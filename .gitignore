@@ -6,3 +6,8 @@ results/*.npz
 hdl/build/
 hdl/obj_dir/
 *.vcd
+hdl/synth.log
+hdl/*.csv
+ctrl/sim_float
+ctrl/sim_double
+ctrl/*.csv

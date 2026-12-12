@@ -23,7 +23,9 @@ P = {
     "Np_pv":     2.0,       # PAPER
     "Vmp_mod":   29.0,      # PAPER
     "Imp_mod":   14.7,      # PAPER
-    "Voc_mod":   35.2,      # ASSUMED (typical for a 29 V / 426 W module)
+    # Voc is DERIVED (below) so that the model's true maximum-power point sits
+    # exactly at the paper's Vmp/Imp for the assumed Isc.
+    "Voc_mod":   None,
     "Isc_mod":   15.6,      # ASSUMED
     "Cpv":       470e-6,    # ASSUMED: PV-side input capacitor
     "Lpv":       2e-3,      # ASSUMED
@@ -104,6 +106,12 @@ P = {
     "kp_vu_pi": 1.5,   "ki_vu_pi": 60.0,
     "kp_iu_pi": 0.003, "ki_iu_pi": 3.0,
 }
+
+# Explicit PV model I = Isc[1 - C1(exp(V/(C2 Voc)) - 1)] passes through
+# (Vmp, Imp) by construction; requiring dP/dV = 0 there gives
+#   Voc = Vmp - ln(1 - Imp/Isc) * Vmp * (Isc - Imp) / Imp
+P["Voc_mod"] = P["Vmp_mod"] - np.log(1.0 - P["Imp_mod"] / P["Isc_mod"]) \
+    * P["Vmp_mod"] * (P["Isc_mod"] - P["Imp_mod"]) / P["Imp_mod"]
 
 NAMES = list(P.keys())
 IDX = {k: i for i, k in enumerate(NAMES)}

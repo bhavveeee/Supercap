@@ -58,12 +58,13 @@ A PV array, a Li-ion battery and an ultracapacitor (UC) share a **300 V DC bus**
 4. Run HIL on the board, with the plant emulated in real time.
 5. Compare HIL results with simulation for PI and SMC/BS/SMC, and write up the work for the Transactions paper.
 
-## Repo layout (planned)
+## Repo layout
 
 ```
-docs/        paper, notes, meeting notes
-simulink/    plant and controller models
-hdl/         generated or hand-written HDL
-hil/         board setup, test scripts, captured data
-results/     plots and tables
+docs/STATUS.md   what is built, how it was verified, deviations, open issues (read first)
+sim/             Python reference model (params.py = every parameter, PAPER/ASSUMED)
+ctrl/            controller in C (portable to C2000 / Zynq ARM) + float plant reference
+hdl/             fixed-point real-time plant in Verilog, Verilator co-sim, Yosys synth
+tools/           generators (params.h, Verilog constants, LUTs) and log comparison
+results/         figures and Table V metrics from the reference model
 ```
