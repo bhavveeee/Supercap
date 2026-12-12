@@ -1,0 +1,62 @@
+{
+  "PI": {
+    "steady_band_V": [
+      299.5,
+      300.8
+    ],
+    "peak_V": 321.7,
+    "min_V": 298.0,
+    "max_abs_dev_V": 21.7,
+    "overshoot_pct": 7.24,
+    "undershoot_pct": 0.68,
+    "time_in_2pct_band_pct": 99.5,
+    "worst_excursion_duration_s": 0.124,
+    "excursions_out_of_band": 1,
+    "speed_err_rms_rpm": 10.77,
+    "torque_err_peak_Nm": 0.07,
+    "battery_peak_current_A": 14.58,
+    "battery_current_rate_peak_A_per_s": 102.7,
+    "uc_peak_current_A": 10.09,
+    "battery_mode_changes": 3
+  },
+  "SMC_BS_SMC": {
+    "steady_band_V": [
+      299.7,
+      301.1
+    ],
+    "peak_V": 304.9,
+    "min_V": 294.0,
+    "max_abs_dev_V": 6.0,
+    "overshoot_pct": 1.62,
+    "undershoot_pct": 2.01,
+    "time_in_2pct_band_pct": 99.9,
+    "worst_excursion_duration_s": 0.008,
+    "excursions_out_of_band": 10,
+    "speed_err_rms_rpm": 10.77,
+    "torque_err_peak_Nm": 0.07,
+    "battery_peak_current_A": 15.0,
+    "battery_current_rate_peak_A_per_s": 91.0,
+    "uc_peak_current_A": 10.0,
+    "battery_mode_changes": 3
+  },
+  "SMC_BS_SMC_paper_EMS_no_guard_slew30": {
+    "steady_band_V": [
+      298.0,
+      303.7
+    ],
+    "peak_V": 332.4,
+    "min_V": 260.3,
+    "max_abs_dev_V": 39.7,
+    "overshoot_pct": 10.8,
+    "undershoot_pct": 13.23,
+    "time_in_2pct_band_pct": 95.9,
+    "worst_excursion_duration_s": 0.404,
+    "excursions_out_of_band": 4,
+    "speed_err_rms_rpm": 10.77,
+    "torque_err_peak_Nm": 0.07,
+    "battery_peak_current_A": 15.0,
+    "battery_current_rate_peak_A_per_s": 604.7,
+    "uc_peak_current_A": 10.0,
+    "battery_mode_changes": 3
+  }
+}

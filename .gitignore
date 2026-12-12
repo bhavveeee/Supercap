@@ -1,2 +1,8 @@
 # Paper PDFs stay out of the public repo
 docs/*.pdf
+__pycache__/
+*.pyc
+results/*.npz
+hdl/build/
+hdl/obj_dir/
+*.vcd
